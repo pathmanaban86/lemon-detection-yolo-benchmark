@@ -21,6 +21,20 @@ keywords:
   - benchmarking
   - citrus
   - lemon detection
+references:
+  - type: data
+    title: "Lemon Dataset"
+    authors:
+      - family-names: Pathmanaban
+        given-names: P.
+    year: 2026
+    publisher:
+      name: "Mendeley Data"
+    version: "V1"
+    doi: "10.17632/hrd9f4rtp5.1"
+    url: "https://doi.org/10.17632/hrd9f4rtp5.1"
+    license: CC-BY-4.0
+
 preferred-citation:
   type: article
   title: "Comprehensive Benchmarking of YOLO Architectures for Real-Time Agricultural Object Detection: A Case Study in Citrus Fruit Recognition"
