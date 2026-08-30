@@ -1,0 +1,12 @@
+# Reference versions used for the paper (NVIDIA T4 / Colab).
+ultralytics==8.4.120
+torch==2.11.0
+torchvision
+torchaudio
+numpy
+matplotlib
+pyyaml
+scipy
+opencv-python
+pillow
+supervision

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the associated paper."
+title: "Comprehensive Benchmarking of YOLO Architectures for Real-Time Agricultural Object Detection: A Case Study in Citrus Fruit Recognition"
+authors:
+  - family-names: Udayagiri
+    given-names: Prasad
+  - family-names: Kallam S
+    given-names: Suresh
+  - family-names: Pugazhendi
+    given-names: Pathmanaban
+  - family-names: Ganapathy
+    given-names: Madasamy Raja
+version: "1.0.0"
+date-released: "2026-01-01"
+license: MIT
+repository-code: "https://github.com/pathmanaban86/lemon-detection-yolo-benchmark"
+keywords:
+  - object detection
+  - YOLO
+  - precision agriculture
+  - benchmarking
+  - citrus
+  - lemon detection
+preferred-citation:
+  type: article
+  title: "Comprehensive Benchmarking of YOLO Architectures for Real-Time Agricultural Object Detection: A Case Study in Citrus Fruit Recognition"
+  authors:
+    - family-names: Udayagiri
+      given-names: Prasad
+    - family-names: Kallam S
+      given-names: Suresh
+    - family-names: Pugazhendi
+      given-names: Pathmanaban
+    - family-names: Ganapathy
+      given-names: Madasamy Raja
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Manuscript ID Access-2026-32891. DOI to be added on publication."

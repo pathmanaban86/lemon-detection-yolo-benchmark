@@ -1,0 +1,19 @@
+# Single-class lemon-detection dataset (source-group-disjoint split)
+# Edit the paths below to point at your local copy of LEMON_DATA_CLEAN.
+# Validation and test contain ORIGINAL images only; augmentation is applied
+# to the training split at train time.
+
+path: /path/to/LEMON_DATA_CLEAN   # dataset root
+train: train/images               # 1,275 images / 10,214 boxes
+val: valid/images                 #    60 images /    377 boxes
+test: test/images                 #    96 images /    748 boxes
+
+nc: 1
+names:
+  0: lemon
+
+# Notes:
+#  - The single 'lemon' class aggregates mature, immature, post-harvest,
+#    diseased, and damaged fruit as natural appearance variation.
+#  - The model does NOT perform maturity, disease, grading, or quality
+#    assessment.

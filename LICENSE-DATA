@@ -1,0 +1,12 @@
+The lemon-detection dataset and its annotations distributed with this project
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, even commercially,
+provided you give appropriate credit to the authors and the accompanying paper,
+provide a link to the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The dataset originates from the Roboflow project "lemon-8fwfh" (workspace
+sem-txysb) and was re-partitioned source-group-disjoint as described in the paper.

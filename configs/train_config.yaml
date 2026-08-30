@@ -1,0 +1,51 @@
+# Unified training protocol — identical for every model and every seed.
+# Matches Table 3 of the manuscript. Consumed by scripts/run_benchmark.py.
+
+# --- schedule (two-stage) ---
+stage1_epochs: 10        # head-only, backbone frozen
+stage2_epochs: 50        # all layers, initialised from Stage-1 best checkpoint
+freeze_backbone: 10      # layers frozen during Stage 1
+patience: 25             # early stopping (Stage 2)
+
+# --- optimisation ---
+optimizer: AdamW
+lr0: 0.0008              # initial learning rate
+lrf: 0.01               # final LR factor (cosine annealing)
+cos_lr: true
+weight_decay: 0.0005
+warmup_epochs: 3
+dropout: 0.1
+
+# --- data / batching ---
+imgsz: 640
+batch: 16
+amp: true               # automatic mixed precision
+
+# --- augmentation (training split only) ---
+mosaic: 1.0
+mixup: 0.1
+copy_paste: 0.05
+scale: 0.5
+fliplr: 0.5
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+close_mosaic: 10        # disable mosaic for final ~20% of Stage 2
+
+# --- initialisation / reproducibility ---
+pretrained: true        # COCO pre-trained weights
+seeds: [0, 1, 2]
+deterministic: true
+
+# --- latency protocol ---
+fps_warmup: 10
+fps_iters: 100
+fps_batch: 1
+fps_precision: native   # no TensorRT/INT8; preprocessing + NMS included
+
+# --- reference environment (paper) ---
+# ultralytics: 8.4.120
+# torch: 2.11.0
+# cuda: 12.8
+# python: 3.12
+# gpu: NVIDIA T4 (Google Colab)
