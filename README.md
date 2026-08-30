@@ -51,10 +51,12 @@ efficiency, not accuracy. See `docs/MODEL_SELECTION.md` for the deployment guide
   validation and test contain original images exclusively.
 - **Licence:** CC BY 4.0.
 
-**Download:** the images and YOLO-format annotations are archived on Mendeley Data
-(DOI to be inserted on publication). The exact per-partition image lists used in the
-paper are in [`manifests/`](manifests/) so the split can be reproduced regardless of
-how the raw archive is unpacked.
+**Download:** the images and YOLO-format annotations are archived on Mendeley Data:
+P. Pathmanaban (2026), *Lemon Dataset*, Mendeley Data, V1,
+doi: [10.17632/hrd9f4rtp5.1](https://doi.org/10.17632/hrd9f4rtp5.1)
+(CC BY 4.0). The exact per-partition image lists used in the paper are in
+[`manifests/`](manifests/) so the split can be reproduced regardless of how the raw
+archive is unpacked.
 
 The dataset originates from the Roboflow project `lemon-8fwfh` (workspace
 `sem-txysb`) and was re-partitioned source-group-disjoint as described in the paper
@@ -201,6 +203,11 @@ future work.
 
 If you use this dataset or code, please cite the paper (see
 [`CITATION.cff`](CITATION.cff)). BibTeX will be added on publication.
+
+Please also cite the dataset:
+
+> P. Pathmanaban (2026), *Lemon Dataset*, Mendeley Data, V1,
+> doi: [10.17632/hrd9f4rtp5.1](https://doi.org/10.17632/hrd9f4rtp5.1)
 
 ## Licence
 
